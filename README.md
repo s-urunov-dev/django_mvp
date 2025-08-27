@@ -8,8 +8,8 @@ Bu loyiha **WebSocket** va **REST API** asosida ishlaydigan buyurtmalarni boshqa
 
 ### 1. Repository-ni klonlash
 ```bash
-git clone <repo-url>
-cd <repo-folder>
+git clone https://github.com/s-urunov-dev/django_mvp
+cd django_mvp
 ```
 
 ### 2. Virtual environment yaratish va aktivatsiya qilish
